@@ -205,6 +205,24 @@ body {
   font-size: 14px;
 }
 
+.resultsLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  margin-top: 16px;
+  padding: 0 15px;
+  border: 1px solid var(--green);
+  border-radius: 10px;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.resultsLink:hover {
+  background: rgba(120, 240, 172, .1);
+}
+
 /* MARKET */
 
 .market {
@@ -517,6 +535,7 @@ input {
   <section class="hero">
     <h1>Tess Cock Prop</h1>
     <p>Which outcome happens?</p>
+    <a class="resultsLink" href="results.html">VIEW RESULTS</a>
   </section>
 
   <section class="market">
