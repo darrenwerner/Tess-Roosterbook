@@ -1,0 +1,766 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RoosterBook - Tess Prop</title>
+
+<style>
+:root {
+  --bg: #06140f;
+  --panel: #0d211a;
+  --card: #10261e;
+  --card-selected: #173a2b;
+  --line: #315243;
+  --green: #78f0ac;
+  --green-bright: #8af4b6;
+  --text: #f3fff8;
+  --muted: #abc9bd;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #081712;
+}
+
+/* TOP BAR */
+
+.top {
+  padding:
+    calc(13px + env(safe-area-inset-top))
+    16px
+    13px;
+  background: #0d2a20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #244238;
+}
+
+.brand {
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: .3px;
+}
+
+.live {
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.liveDot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 4px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+/* HERO */
+
+.hero {
+  padding: 22px 16px 20px;
+  background: linear-gradient(135deg, #123a2b, #071712);
+}
+
+.hero h1 {
+  margin: 0 0 5px;
+  font-size: clamp(23px, 7vw, 30px);
+  line-height: 1.08;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* MARKET */
+
+.market {
+  padding: 18px 14px 14px;
+}
+
+.marketHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .4px;
+}
+
+#clock {
+  color: #92b3a6;
+  text-align: right;
+  font-weight: 700;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.choice {
+  width: 100%;
+  min-height: 106px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: white;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.choice:active {
+  transform: scale(.985);
+}
+
+.choice.selected {
+  border: 2px solid var(--green);
+  padding: 15px;
+  background: var(--card-selected);
+}
+
+.choiceTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.choiceTitle {
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 900;
+}
+
+.odds {
+  flex: 0 0 auto;
+  color: var(--green-bright);
+  font-size: 27px;
+  line-height: 1;
+  font-weight: 900;
+}
+
+.move {
+  display: block;
+  margin-top: 11px;
+  color: #b7cec4;
+  font-size: 12px;
+}
+
+.up {
+  color: #78f0ac;
+}
+
+.down {
+  color: #ff8c8c;
+}
+
+/* ACTIVITY TICKER */
+
+.ticker {
+  margin: 0 14px 14px;
+  padding: 12px;
+  min-height: 44px;
+  border: 1px solid #28483c;
+  border-radius: 11px;
+  background: #10231c;
+  color: #b7cec4;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+/* BET SLIP */
+
+.slipWrap {
+  position: sticky;
+  bottom: 0;
+  padding:
+    0 10px
+    calc(10px + env(safe-area-inset-bottom));
+  z-index: 10;
+}
+
+.slip {
+  padding: 16px;
+  border: 1px solid #c9ddd1;
+  border-radius: 16px;
+  background: #f0f8f3;
+  color: #10251b;
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, .28);
+}
+
+.slip h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  min-height: 35px;
+  font-size: 13px;
+}
+
+.row strong {
+  text-align: right;
+}
+
+.stakeRow {
+  margin-top: 6px;
+}
+
+input {
+  width: 118px;
+  min-height: 43px;
+  padding: 8px 10px;
+  border: 1px solid #9cb3a7;
+  border-radius: 9px;
+  background: white;
+  color: #10251b;
+  font-size: 17px;
+  text-align: right;
+}
+
+.returnValue {
+  color: #08753e;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.place {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 11px;
+  background: #137a45;
+  color: white;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.place:active:not(:disabled) {
+  background: #0e6538;
+  transform: scale(.99);
+}
+
+.place:disabled {
+  opacity: .45;
+}
+
+#status {
+  min-height: 18px;
+  margin-top: 8px;
+  color: #0a6439;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* FOOTER */
+
+.disclaimer {
+  padding: 6px 16px 120px;
+  color: #78998b;
+  font-size: 9px;
+  line-height: 1.5;
+  text-align: center;
+  letter-spacing: .3px;
+}
+
+/* TABLET / DESKTOP */
+
+@media (min-width: 650px) {
+  body {
+    padding: 28px 16px;
+  }
+
+  .app {
+    min-height: auto;
+    border: 1px solid #315243;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 22px 60px rgba(0,0,0,.5);
+  }
+
+  .top {
+    padding: 15px 22px;
+  }
+
+  .hero {
+    padding: 26px 22px;
+  }
+
+  .market {
+    padding: 20px 22px 16px;
+  }
+
+  .choices {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ticker {
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  .slipWrap {
+    position: static;
+    padding: 0 22px 22px;
+  }
+
+  .slip {
+    box-shadow: none;
+  }
+
+  .disclaimer {
+    padding-bottom: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="app">
+
+  <header class="top">
+    <div class="brand">🐓 ROOSTERBOOK</div>
+
+    <div class="live">
+      <span class="liveDot"></span>
+      FAKE LIVE ODDS
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Tess Rooster Prop</h1>
+    <p>Which outcome happens?</p>
+  </section>
+
+  <section class="market">
+
+    <div class="marketHeader">
+      <span>SIMULATED LIVE MARKET</span>
+      <span id="clock">Updating...</span>
+    </div>
+
+    <div class="choices">
+
+      <button
+        class="choice"
+        type="button"
+        data-side="one"
+        aria-pressed="false">
+
+        <div class="choiceTop">
+          <span class="choiceTitle">
+            🐓 ONE BIG BLACK ROOSTER
+          </span>
+
+          <span class="odds" id="oddsOne">
+            +120
+          </span>
+        </div>
+
+        <span class="move" id="moveOne">
+          ▲ Fake market moving
+        </span>
+
+      </button>
+
+      <button
+        class="choice"
+        type="button"
+        data-side="two"
+        aria-pressed="false">
+
+        <div class="choiceTop">
+          <span class="choiceTitle">
+            🐓🐓 TWO BIG BLACK ROOSTERS
+          </span>
+
+          <span class="odds" id="oddsTwo">
+            -105
+          </span>
+        </div>
+
+        <span class="move" id="moveTwo">
+          ▼ Fake market moving
+        </span>
+
+      </button>
+
+    </div>
+  </section>
+
+  <div
+    class="ticker"
+    id="ticker"
+    aria-live="polite">
+    🔥 Simulated market activity increasing...
+  </div>
+
+  <div class="slipWrap">
+
+    <section class="slip">
+
+      <h2>PLAY-MONEY BET SLIP</h2>
+
+      <div class="row">
+        <span>Selection</span>
+        <strong id="selection">
+          Choose above
+        </strong>
+      </div>
+
+      <div class="row">
+        <span>Locked fake odds</span>
+        <strong id="lockedOdds">
+          --
+        </strong>
+      </div>
+
+      <div class="row stakeRow">
+        <label for="stake">
+          Fake stake
+        </label>
+
+        <input
+          id="stake"
+          type="number"
+          inputmode="decimal"
+          value="20"
+          min="1"
+          max="10000">
+      </div>
+
+      <div class="row">
+        <span>Simulated return</span>
+
+        <strong
+          class="returnValue"
+          id="return">
+          $0.00
+        </strong>
+      </div>
+
+      <button
+        class="place"
+        id="placeBet"
+        type="button"
+        disabled>
+        PLACE SIMULATED BET
+      </button>
+
+      <div
+        id="status"
+        aria-live="polite">
+      </div>
+
+    </section>
+
+  </div>
+
+  <footer class="disclaimer">
+    PARODY / SIMULATION • RANDOMLY GENERATED FAKE ODDS •
+    NO REAL-MONEY WAGERING
+  </footer>
+
+</main>
+
+<script>
+(() => {
+  let oneOdds = 120;
+  let twoOdds = -105;
+
+  let selected = "";
+  let lockedOdds = 0;
+
+  const oddsOne =
+    document.getElementById("oddsOne");
+
+  const oddsTwo =
+    document.getElementById("oddsTwo");
+
+  const moveOne =
+    document.getElementById("moveOne");
+
+  const moveTwo =
+    document.getElementById("moveTwo");
+
+  const clock =
+    document.getElementById("clock");
+
+  const ticker =
+    document.getElementById("ticker");
+
+  const selection =
+    document.getElementById("selection");
+
+  const locked =
+    document.getElementById("lockedOdds");
+
+  const stake =
+    document.getElementById("stake");
+
+  const simulatedReturn =
+    document.getElementById("return");
+
+  const placeBet =
+    document.getElementById("placeBet");
+
+  const status =
+    document.getElementById("status");
+
+  const choices =
+    [...document.querySelectorAll(".choice")];
+
+
+  function formatOdds(value) {
+    return value > 0
+      ? "+" + value
+      : String(value);
+  }
+
+
+  function toDecimal(value) {
+    return value > 0
+      ? 1 + value / 100
+      : 1 + 100 / Math.abs(value);
+  }
+
+
+  function getStake() {
+    let value = Number(stake.value);
+
+    if (!Number.isFinite(value)) {
+      value = 1;
+    }
+
+    return Math.max(
+      1,
+      Math.min(10000, value)
+    );
+  }
+
+
+  function calculateReturn() {
+    if (!selected) {
+      simulatedReturn.textContent =
+        "$0.00";
+
+      return;
+    }
+
+    const payout =
+      getStake() *
+      toDecimal(lockedOdds);
+
+    simulatedReturn.textContent =
+      "$" + payout.toFixed(2);
+  }
+
+
+  function updateDirection(
+    element,
+    current,
+    previous
+  ) {
+    const wentUp =
+      current >= previous;
+
+    element.textContent =
+      wentUp
+        ? "▲ Fake odds moving"
+        : "▼ Fake odds moving";
+
+    element.className =
+      "move " +
+      (wentUp ? "up" : "down");
+  }
+
+
+  function updateOdds() {
+    const oldOne = oneOdds;
+    const oldTwo = twoOdds;
+
+    const changes =
+      [-15, -10, -5, 5, 10, 15];
+
+    const randomChange = () =>
+      changes[
+        Math.floor(
+          Math.random() *
+          changes.length
+        )
+      ];
+
+    oneOdds += randomChange();
+    twoOdds += randomChange();
+
+    oneOdds =
+      Math.max(
+        -200,
+        Math.min(300, oneOdds)
+      );
+
+    twoOdds =
+      Math.max(
+        -200,
+        Math.min(300, twoOdds)
+      );
+
+    oddsOne.textContent =
+      formatOdds(oneOdds);
+
+    oddsTwo.textContent =
+      formatOdds(twoOdds);
+
+    updateDirection(
+      moveOne,
+      oneOdds,
+      oldOne
+    );
+
+    updateDirection(
+      moveTwo,
+      twoOdds,
+      oldTwo
+    );
+
+    clock.textContent =
+      new Date().toLocaleTimeString(
+        [],
+        {
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit"
+        }
+      );
+
+    ticker.textContent =
+      Math.random() > 0.5
+        ? "🔥 One-rooster action is moving the fake line..."
+        : "🔥 Two-rooster action is moving the fake line...";
+  }
+
+
+  choices.forEach(button => {
+    button.addEventListener(
+      "click",
+      () => {
+
+        choices.forEach(item => {
+          item.classList.remove(
+            "selected"
+          );
+
+          item.setAttribute(
+            "aria-pressed",
+            "false"
+          );
+        });
+
+        button.classList.add(
+          "selected"
+        );
+
+        button.setAttribute(
+          "aria-pressed",
+          "true"
+        );
+
+        selected =
+          button.dataset.side;
+
+        lockedOdds =
+          selected === "one"
+            ? oneOdds
+            : twoOdds;
+
+        selection.textContent =
+          selected === "one"
+            ? "ONE BIG BLACK ROOSTER"
+            : "TWO BIG BLACK ROOSTERS";
+
+        locked.textContent =
+          formatOdds(lockedOdds);
+
+        placeBet.disabled = false;
+
+        status.textContent = "";
+
+        calculateReturn();
+      }
+    );
+  });
+
+
+  stake.addEventListener(
+    "input",
+    calculateReturn
+  );
+
+
+  placeBet.addEventListener(
+    "click",
+    () => {
+
+      if (!selected) {
+        return;
+      }
+
+      status.textContent =
+        "✓ Simulated bet accepted at " +
+        formatOdds(lockedOdds) +
+        ".";
+    }
+  );
+
+
+  updateOdds();
+
+  setInterval(
+    updateOdds,
+    1000
+  );
+})();
+</script>
+
+</body>
+</html>
