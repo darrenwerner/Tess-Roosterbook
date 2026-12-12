@@ -32,6 +32,114 @@ body {
     "Segoe UI", sans-serif;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+.opening {
+  width: 100%;
+  max-width: 700px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding:
+    calc(24px + env(safe-area-inset-top))
+    22px
+    calc(24px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 80% 15%, rgba(120, 240, 172, .16), transparent 32%),
+    linear-gradient(145deg, #102f23, #071712 72%);
+  overflow: hidden;
+}
+
+.openingTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 800;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+
+.openingMark {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #70a891;
+  border-radius: 50%;
+  background: rgba(120, 240, 172, .08);
+  font-size: 24px;
+}
+
+.openingContent {
+  max-width: 520px;
+  margin: auto 0;
+  padding: 44px 0;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.opening h1 {
+  margin: 0;
+  max-width: 590px;
+  font-size: clamp(52px, 15vw, 92px);
+  line-height: .86;
+  letter-spacing: -4px;
+}
+
+.opening h1 span {
+  color: var(--green);
+}
+
+.openingCopy {
+  max-width: 430px;
+  margin: 24px 0 28px;
+  color: #bed4c9;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.enterMarket {
+  width: 100%;
+  min-height: 58px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--green);
+  color: #082016;
+  font-size: 15px;
+  font-weight: 950;
+  letter-spacing: .4px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.enterMarket:active {
+  transform: scale(.985);
+  background: var(--green-bright);
+}
+
+.openingDisclaimer {
+  color: #78998b;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+
 .app {
   width: 100%;
   max-width: 700px;
@@ -309,6 +417,21 @@ input {
     padding: 28px 16px;
   }
 
+  .opening {
+    min-height: 680px;
+    border: 1px solid #315243;
+    border-radius: 20px;
+    box-shadow: 0 22px 60px rgba(0,0,0,.5);
+  }
+
+  .openingContent {
+    padding: 52px 28px;
+  }
+
+  .enterMarket {
+    max-width: 280px;
+  }
+
   .app {
     min-height: auto;
     border: 1px solid #315243;
@@ -356,7 +479,30 @@ input {
 
 <body>
 
-<main class="app">
+<main class="opening" id="opening">
+  <div class="openingTop">
+    <span>CockBook</span>
+    <div class="openingMark" aria-hidden="true">🐓</div>
+  </div>
+
+  <section class="openingContent">
+    <p class="eyebrow">Tess's live prop market</p>
+    <h1>Make the <span>call.</span></h1>
+    <p class="openingCopy">
+      One big black cock or two? Step into the simulated market
+      and place your play-money bet.
+    </p>
+    <button class="enterMarket" id="enterMarket" type="button">
+      ENTER THE MARKET
+    </button>
+  </section>
+
+  <div class="openingDisclaimer">
+    Parody / simulation • No real money • No real wagers
+  </div>
+</main>
+
+<main class="app" id="market" hidden>
 
   <header class="top">
     <div class="brand">🐓 COCKBOOK</div>
@@ -546,6 +692,15 @@ input {
 
   const status =
     document.getElementById("status");
+
+  const opening =
+    document.getElementById("opening");
+
+  const market =
+    document.getElementById("market");
+
+  const enterMarket =
+    document.getElementById("enterMarket");
 
   const choices =
     [...document.querySelectorAll(".choice")];
@@ -753,11 +908,17 @@ input {
   );
 
 
-  updateOdds();
-
-  setInterval(
-    updateOdds,
-    1000
+  enterMarket.addEventListener(
+    "click",
+    () => {
+      opening.hidden = true;
+      market.hidden = false;
+      updateOdds();
+      setInterval(
+        updateOdds,
+        1000
+      );
+    }
   );
 })();
 </script>
