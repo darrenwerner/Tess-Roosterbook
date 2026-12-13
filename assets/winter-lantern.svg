@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">The lantern trail</title>
+  <desc id="desc">A snowy village glows beneath a starry winter sky, with a lantern, fir trees, and a little rooster.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#15263e"/>
+      <stop offset="1" stop-color="#542d3d"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1">
+      <stop stop-color="#f8e8d0"/>
+      <stop offset="1" stop-color="#a8c6c1"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffd982" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffd982" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="785" cy="105" r="44" fill="#f3d9a0"/>
+  <circle cx="785" cy="105" r="92" fill="url(#glow)" opacity=".55"/>
+  <g fill="#fff1d2" opacity=".9">
+    <circle cx="96" cy="78" r="3"/><circle cx="205" cy="126" r="2"/>
+    <circle cx="335" cy="63" r="3"/><circle cx="451" cy="115" r="2"/>
+    <circle cx="590" cy="67" r="3"/><circle cx="900" cy="190" r="2"/>
+    <path d="M142 166h18m-9-9v18M678 170h16m-8-8v16" stroke="#fff1d2" stroke-width="2"/>
+  </g>
+  <path d="M0 338 130 182l126 156 120-195 144 195 115-168 150 168 85-120 90 120v202H0z" fill="#203647"/>
+  <path d="M0 390 120 274l105 116 118-147 137 147 130-126 118 126 116-90 116 90v150H0z" fill="#142d34"/>
+  <path d="M0 420q190-64 362-4t312 3q154-48 286 5v116H0z" fill="url(#snow)"/>
+  <g>
+    <path d="m88 415 72-148 72 148z" fill="#174438"/><path d="m101 376 59-119 58 119z" fill="#205844"/>
+    <path d="m718 416 81-169 82 169z" fill="#174438"/><path d="m733 369 66-136 66 136z" fill="#205844"/>
+    <path d="M344 352h190v126H344z" fill="#742f3a"/>
+    <path d="m322 356 116-106 116 106z" fill="#342435"/>
+    <path d="M421 408h43v70h-43z" fill="#4a2930"/>
+    <g fill="#ffd982">
+      <rect x="365" y="376" width="30" height="34" rx="4"/><rect x="483" y="376" width="30" height="34" rx="4"/>
+    </g>
+    <path d="M380 376v34m-15-17h30m118-17v34m-15-17h30" stroke="#a95745" stroke-width="4"/>
+  </g>
+  <path d="M24 335q112 25 198-4t152 2" fill="none" stroke="#f5c96b" stroke-width="5" stroke-dasharray="2 19" stroke-linecap="round"/>
+  <g transform="translate(630 342)">
+    <circle cx="65" cy="75" r="84" fill="url(#glow)"/>
+    <path d="M48 30h34l-4 58H52z" fill="#49343a" stroke="#f5c96b" stroke-width="5"/>
+    <path d="M54 39h22v32H54z" fill="#ffd982"/>
+    <path d="M55 29q9-22 20 0" fill="none" stroke="#f5c96b" stroke-width="5"/>
+  </g>
+  <g transform="translate(236 389)">
+    <ellipse cx="0" cy="45" rx="30" ry="7" fill="#718a85" opacity=".45"/>
+    <ellipse cx="0" cy="19" rx="26" ry="22" fill="#a9473e"/>
+    <circle cx="20" cy="0" r="13" fill="#b75445"/>
+    <path d="m31 1 17 7-17 5z" fill="#f5c96b"/>
+    <path d="M12-12q-10-17-2-22 10 4 9 19 5-18 17-17 4 11-11 24" fill="#c94f48"/>
+    <path d="m-4 38-5 15m20-15-3 15" stroke="#f5c96b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-25 16q-20-15-25-3 4 18 27 16" fill="#722f37"/>
+    <circle cx="23" cy="-2" r="2" fill="#251e2b"/>
+    <path d="M-6 10q5 14 14 14" fill="none" stroke="#f5c96b" stroke-width="6"/>
+  </g>
+  <g fill="#fff" opacity=".85">
+    <circle cx="80" cy="480" r="3"/><circle cx="180" cy="505" r="2"/><circle cx="302" cy="470" r="3"/>
+    <circle cx="572" cy="498" r="2"/><circle cx="849" cy="469" r="3"/><circle cx="918" cy="510" r="2"/>
+  </g>
+</svg>

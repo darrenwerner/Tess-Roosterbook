@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='54'%3E🐓%3C/text%3E%3C/svg%3E">
-<title>CockBook - Tess Prop</title>
+<title>Tess and the Midnight Rooster | Roosterbook</title>
 
 <style>
 :root {
@@ -50,8 +50,8 @@ body {
   flex-direction: column;
   justify-content: space-between;
   background:
-    radial-gradient(circle at 80% 15%, rgba(120, 240, 172, .16), transparent 32%),
-    linear-gradient(145deg, #102f23, #071712 72%);
+    radial-gradient(circle at 80% 15%, rgba(245, 201, 107, .18), transparent 32%),
+    linear-gradient(145deg, #3c1b27, #10251d 58%, #071712);
   overflow: hidden;
 }
 
@@ -113,20 +113,23 @@ body {
   line-height: 1.55;
 }
 
-.openingFrames {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin: -18px 0 28px;
+.coverArt {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid rgba(245, 201, 107, .55);
+  border-radius: 16px;
+  background: #06140f;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .28);
 }
 
-.openingFrames img {
-  width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border: 1px solid #315243;
-  border-radius: 12px;
-  background: #06140f;
+.storyTeaser {
+  max-width: 470px;
+  margin: 14px 0 24px;
+  color: #e5d5c7;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .enterMarket {
@@ -206,7 +209,9 @@ body {
 
 .hero {
   padding: 22px 16px 20px;
-  background: linear-gradient(135deg, #123a2b, #071712);
+  background:
+    radial-gradient(circle at 95% 0, rgba(159, 63, 72, .24), transparent 38%),
+    linear-gradient(135deg, #33202a, #10291f 70%, #071712);
 }
 
 .hero h1 {
@@ -221,20 +226,23 @@ body {
   font-size: 14px;
 }
 
-.frameStrip {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 7px;
+.heroArtwork {
+  display: block;
+  width: 100%;
+  max-height: 250px;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  border: 1px solid rgba(245, 201, 107, .45);
+  border-radius: 13px;
   margin-top: 16px;
+  background: #06140f;
 }
 
-.frameStrip img {
-  width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border: 1px solid #315243;
-  border-radius: 9px;
-  background: #06140f;
+.storyBeat {
+  margin: 13px 0 0;
+  color: #e5d5c7;
+  font-size: 13px;
+  line-height: 1.55;
 }
 
 .resultsLink {
@@ -532,60 +540,60 @@ input {
 
 <main class="opening" id="opening">
   <div class="openingTop">
-    <span>CockBook</span>
+    <span>Roosterbook · Winter edition</span>
     <div class="openingMark" aria-hidden="true">🐓</div>
   </div>
 
   <section class="openingContent">
-    <p class="eyebrow">Tess's live prop market</p>
-    <h1>Make the <span>call.</span></h1>
+    <p class="eyebrow">A festive Krampusnacht tale</p>
+    <h1>Tess and the <span>Midnight Rooster</span></h1>
     <p class="openingCopy">
-      One big black cock or two? Step into the simulated market
-      and place your play-money bet.
+      A winter story of lantern light, a curious Krampus, and one
+      very memorable Christmas chorus.
     </p>
-    <div class="openingFrames" aria-label="Frames captured from the rooster prop video">
-      <img src="assets/video-frames/frame-01.jpg" alt="Rooster prop video frame one">
-      <img src="assets/video-frames/frame-03.jpg" alt="Rooster prop video frame two">
-      <img src="assets/video-frames/frame-05.jpg" alt="Rooster prop video frame three">
-    </div>
+    <img class="coverArt" src="assets/winter-lantern.svg" alt="A lantern-lit winter village where Tess's rooster waits beneath the Christmas lights">
+    <p class="storyTeaser">
+      On a snowy eve, Tess follows a trail of golden lights and hears
+      hoofbells beyond the pines. Krampus has come to town—but the
+      roosters may have a song that can soften even his sternest mood.
+    </p>
     <button class="enterMarket" id="enterMarket" type="button">
-      ENTER THE MARKET
+      FOLLOW THE LANTERNS
     </button>
   </section>
 
   <div class="openingDisclaimer">
-    Parody / simulation • No real money • No real wagers
+    A playful holiday story • No real-money wagering
   </div>
 </main>
 
 <main class="app" id="market" hidden>
 
   <header class="top">
-    <div class="brand">🐓 COCKBOOK</div>
+    <div class="brand">🐓 ROOSTERBOOK</div>
 
     <div class="live">
       <span class="liveDot"></span>
-      FAKE LIVE ODDS
+      WINTER STORY MODE
     </div>
   </header>
 
   <section class="hero">
-    <h1>Tess Cock Prop</h1>
-    <p>Which outcome happens?</p>
-    <div class="frameStrip" aria-label="Video highlights">
-      <img src="assets/video-frames/frame-02.jpg" alt="Video highlight one">
-      <img src="assets/video-frames/frame-04.jpg" alt="Video highlight two">
-      <img src="assets/video-frames/frame-06.jpg" alt="Video highlight three">
-      <img src="assets/video-frames/frame-07.jpg" alt="Video highlight four">
-    </div>
-    <a class="resultsLink" href="results.html">VIEW RESULTS</a>
+    <h1>The Midnight Rooster</h1>
+    <p>Will one voice call—or will the whole chorus answer?</p>
+    <img class="heroArtwork" src="assets/krampus-arrival.svg" alt="Krampus arrives at the snowy village carrying a sack as a rooster watches from the lantern glow">
+    <p class="storyBeat">
+      The bells grow louder. Make a just-for-fun prediction about
+      Tess's Christmas Eve carol, then discover how the night unfolds.
+    </p>
+    <a class="resultsLink" href="results.html">READ THE ENDING</a>
   </section>
 
   <section class="market">
 
     <div class="marketHeader">
-      <span>SIMULATED LIVE MARKET</span>
-      <span id="clock">Updating...</span>
+      <span>CHOOSE THE CHRISTMAS CAROL</span>
+      <span id="clock">Listening...</span>
     </div>
 
     <div class="choices">
@@ -598,7 +606,7 @@ input {
 
         <div class="choiceTop">
           <span class="choiceTitle">
-            🐓 ONE BIG BLACK COCK
+            🐓 ONE ROOSTER STARTS THE CAROL
           </span>
 
           <span class="odds" id="oddsOne">
@@ -607,7 +615,7 @@ input {
         </div>
 
         <span class="move" id="moveOne">
-          ▲ Fake market moving
+          ▲ Story odds rising
         </span>
 
       </button>
@@ -620,7 +628,7 @@ input {
 
         <div class="choiceTop">
           <span class="choiceTitle">
-            🐓🐓 TWO BIG BLACK COCKS
+            🐓🐓 TWO ROOSTERS LEAD THE CHORUS
           </span>
 
           <span class="odds" id="oddsTwo">
@@ -629,7 +637,7 @@ input {
         </div>
 
         <span class="move" id="moveTwo">
-          ▼ Fake market moving
+          ▼ Story odds easing
         </span>
 
       </button>
@@ -641,14 +649,14 @@ input {
     class="ticker"
     id="ticker"
     aria-live="polite">
-    🔥 Simulated market activity increasing...
+    ✨ The village listens for the first note...
   </div>
 
   <div class="slipWrap">
 
     <section class="slip">
 
-      <h2>PLAY-MONEY BET SLIP</h2>
+      <h2>JUST-FOR-FUN PREDICTION</h2>
 
       <div class="row">
         <span>Selection</span>
@@ -658,7 +666,7 @@ input {
       </div>
 
       <div class="row">
-        <span>Locked fake odds</span>
+        <span>Story odds</span>
         <strong id="lockedOdds">
           --
         </strong>
@@ -666,7 +674,7 @@ input {
 
       <div class="row stakeRow">
         <label for="stake">
-          Fake stake
+          Pretend points
         </label>
 
         <input
@@ -684,7 +692,7 @@ input {
       </div>
 
       <div class="row">
-        <span>Simulated return</span>
+        <span>Possible story points</span>
 
         <strong
           class="returnValue"
@@ -698,7 +706,7 @@ input {
         id="placeBet"
         type="button"
         disabled>
-        PLACE SIMULATED BET
+        LOCK IN PREDICTION
       </button>
 
       <div
@@ -711,8 +719,7 @@ input {
   </div>
 
   <footer class="disclaimer">
-    PARODY / SIMULATION • RANDOMLY GENERATED FAKE ODDS •
-    NO REAL-MONEY WAGERING
+    FESTIVE FICTION • PRETEND POINTS ONLY • NO REAL-MONEY WAGERING
   </footer>
 
 </main>
@@ -829,8 +836,8 @@ input {
 
     element.textContent =
       wentUp
-        ? "▲ Fake odds moving"
-        : "▼ Fake odds moving";
+        ? "▲ Story odds rising"
+        : "▼ Story odds easing";
 
     element.className =
       "move " +
@@ -898,8 +905,8 @@ input {
 
     ticker.textContent =
       Math.random() > 0.5
-        ? "🔥 One-cock action is moving the fake line..."
-        : "🔥 Two-cock action is moving the fake line...";
+        ? "✨ A solo rooster's note drifts over the rooftops..."
+        : "✨ A second rooster answers from the snowy barn...";
   }
 
 
@@ -938,8 +945,8 @@ input {
 
         selection.textContent =
           selected === "one"
-            ? "ONE BIG BLACK COCK"
-            : "TWO BIG BLACK COCKS";
+            ? "ONE ROOSTER STARTS THE CAROL"
+            : "TWO ROOSTERS LEAD THE CHORUS";
 
         locked.textContent =
           formatOdds(lockedOdds);
@@ -979,11 +986,11 @@ input {
       }
 
       status.textContent =
-        "✓ Simulated bet accepted at " +
+        "✨ Holiday prediction locked at " +
         formatOdds(lockedOdds) +
-        " for $" +
-        getStake().toFixed(2) +
-        ".";
+        " for " +
+        getStake().toFixed(0) +
+        " pretend points.";
     }
   );
 

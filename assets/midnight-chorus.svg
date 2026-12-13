@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">The midnight chorus</title>
+  <desc id="desc">Two roosters sing under a strand of holiday lights while a friendly Krampus listens beside a snowy village hearth.</desc>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#18263c"/><stop offset="1" stop-color="#66364a"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#f8e8d2"/><stop offset="1" stop-color="#a7c7c1"/></linearGradient>
+    <radialGradient id="warm"><stop stop-color="#ffd97f" stop-opacity=".55"/><stop offset="1" stop-color="#ffd97f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#night)"/>
+  <circle cx="796" cy="104" r="43" fill="#f8e8c1"/>
+  <g fill="#fff2d6"><circle cx="98" cy="75" r="3"/><circle cx="220" cy="136" r="2"/><circle cx="412" cy="62" r="3"/><circle cx="632" cy="81" r="2"/><circle cx="903" cy="187" r="3"/></g>
+  <path d="M0 357 118 206l120 151 133-188 125 188 130-163 122 163 106-128 106 128v183H0z" fill="#26394a"/>
+  <path d="M0 414q185-69 346-5t319 0q172-59 295 6v125H0z" fill="url(#ground)"/>
+  <path d="M0 107q150-40 299 0t300 0q171-42 361 0" fill="none" stroke="#f5c96b" stroke-width="5"/>
+  <g>
+    <circle cx="88" cy="98" r="12" fill="#ffd875"/><circle cx="175" cy="88" r="11" fill="#f27f65"/>
+    <circle cx="264" cy="101" r="12" fill="#8fe0aa"/><circle cx="350" cy="94" r="11" fill="#ffd875"/>
+    <circle cx="444" cy="99" r="12" fill="#f27f65"/><circle cx="538" cy="91" r="11" fill="#8fe0aa"/>
+    <circle cx="630" cy="99" r="12" fill="#ffd875"/><circle cx="721" cy="90" r="11" fill="#f27f65"/>
+    <circle cx="814" cy="100" r="12" fill="#8fe0aa"/><circle cx="898" cy="92" r="11" fill="#ffd875"/>
+  </g>
+  <g transform="translate(207 317)">
+    <circle cx="0" cy="25" r="112" fill="url(#warm)"/>
+    <ellipse cx="0" cy="91" rx="80" ry="12" fill="#718b83" opacity=".35"/>
+    <ellipse cx="-3" cy="45" rx="52" ry="43" fill="#a7463e"/>
+    <circle cx="38" cy="7" r="27" fill="#bd5144"/>
+    <path d="m61 4 39 16-39 14z" fill="#f3c55e"/>
+    <path d="M27-12q-27-28-10-42 24 8 23 35 12-36 38-26 7 24-28 44" fill="#d0524b"/>
+    <path d="M-39 46q-43-42-59-18 11 45 57 48" fill="#75313b"/>
+    <path d="M-24 79-32 106m36-28-2 29" stroke="#936043" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="45" cy="2" r="4" fill="#241f2b"/><path d="M-20 21q16 27 38 24" fill="none" stroke="#f5c96b" stroke-width="13"/>
+  </g>
+  <g transform="translate(396 341) scale(.8)">
+    <ellipse cx="0" cy="91" rx="80" ry="12" fill="#718b83" opacity=".35"/>
+    <ellipse cx="-3" cy="45" rx="52" ry="43" fill="#c67b3f"/>
+    <circle cx="38" cy="7" r="27" fill="#db9147"/>
+    <path d="m61 4 39 16-39 14z" fill="#f3c55e"/>
+    <path d="M27-12q-27-28-10-42 24 8 23 35 12-36 38-26 7 24-28 44" fill="#cf4c42"/>
+    <path d="M-39 46q-43-42-59-18 11 45 57 48" fill="#8b473a"/>
+    <path d="M-24 79-32 106m36-28-2 29" stroke="#936043" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="45" cy="2" r="4" fill="#241f2b"/><path d="M-20 21q16 27 38 24" fill="none" stroke="#f5c96b" stroke-width="13"/>
+  </g>
+  <g transform="translate(610 175)">
+    <ellipse cx="112" cy="273" rx="116" ry="16" fill="#718b83" opacity=".35"/>
+    <path d="M47 64Q5-3 65-19q52 39 32 94M158 60q-10-76 48-84 39 58-4 104" fill="#493b3a" stroke="#c28c57" stroke-width="12" stroke-linecap="round"/>
+    <path d="M64 82Q108 47 161 82l20 43-34 34-72-19-24-34z" fill="#b46b47"/>
+    <path d="M53 151q-32 47-3 116l48 7 22-70 30 70 50-7q15-95-30-122z" fill="#2d3b49"/>
+    <path d="M88 173q35 30 67 0" fill="none" stroke="#d4a36a" stroke-width="8"/>
+    <path d="M61 265h43m53 0h40" stroke="#51363a" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="102" cy="99" r="5" fill="#ffe38b"/><circle cx="151" cy="99" r="5" fill="#ffe38b"/>
+    <path d="M108 126q18 12 35 0" fill="none" stroke="#633941" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M0 488q157-44 285 2t270 0q153-46 405 4" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+  <g fill="#fff" opacity=".8"><circle cx="58" cy="465" r="3"/><circle cx="479" cy="462" r="3"/><circle cx="902" cy="478" r="2"/></g>
+</svg>

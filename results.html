@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='54'%3E🐓%3C/text%3E%3C/svg%3E">
-<title>Tess Rooster Prop Results</title>
+<title>The Midnight Chorus | Tess and the Midnight Rooster</title>
 <style>
 :root {
   color-scheme: dark;
@@ -38,7 +38,7 @@ main {
   border: 1px solid var(--line);
   border-radius: 18px;
   background:
-    radial-gradient(circle at 90% 0, rgba(120, 240, 172, .13), transparent 35%),
+    radial-gradient(circle at 90% 0, rgba(245, 201, 107, .15), transparent 35%),
     var(--panel);
 }
 
@@ -64,38 +64,45 @@ h1 {
   font-weight: 900;
 }
 
-video {
+.storyArt {
   display: block;
   width: 100%;
-  max-height: 70vh;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: #000;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid rgba(245, 201, 107, .48);
+  border-radius: 14px;
+  background: #06140f;
 }
 
-.frameGallery {
+.storyCopy {
+  color: #e5d5c7;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.storyGallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
-  margin-top: 18px;
+  margin: 18px 0;
 }
 
-.frameGallery figure {
+.storyGallery figure {
   margin: 0;
   overflow: hidden;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(245, 201, 107, .35);
   border-radius: 12px;
   background: #081712;
 }
 
-.frameGallery img {
+.storyGallery img {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-.frameGallery figcaption {
+.storyGallery figcaption {
   padding: 9px 10px;
   color: var(--muted);
   font-size: 11px;
@@ -144,41 +151,36 @@ video {
 </head>
 <body>
 <main>
-  <p class="eyebrow">Tess's rooster prop</p>
-  <h1>Results</h1>
-  <p class="outcome" role="status">🐓🐓 Two roosters</p>
-  <video controls playsinline preload="metadata" aria-label="Video showing the rooster prop results">
-    <source src="assets/results.mp4" type="video/mp4">
-    Your browser can't play this video.
-  </video>
-  <section class="frameGallery" aria-label="Images captured from the results video">
+  <p class="eyebrow">A Krampusnacht story</p>
+  <h1>The Midnight Chorus</h1>
+  <p class="outcome" role="status">🐓🐓 Two roosters answer the call</p>
+  <img class="storyArt" src="assets/midnight-chorus.svg" alt="Two roosters sing beneath holiday lights while Krampus sets down his sack and listens">
+  <p class="storyCopy">
+    Tess raised her lantern, and one brave rooster called into the
+    winter dark. From the barn came a second voice—then a joyful duet
+    that rang across the rooftops. Krampus paused beneath the old
+    fir tree. He had arrived expecting mischief, but the warm chorus
+    reminded him of a place by the fire and a table full of friends.
+  </p>
+  <section class="storyGallery" aria-label="Scenes from the holiday story">
     <figure>
-      <img src="assets/video-frames/frame-01.jpg" alt="Captured video frame one">
-      <figcaption>Frame 01</figcaption>
+      <img src="assets/krampus-arrival.svg" alt="Krampus follows the lanterns into Tess's village">
+      <figcaption>Chapter one · The visitor</figcaption>
     </figure>
     <figure>
-      <img src="assets/video-frames/frame-02.jpg" alt="Captured video frame two">
-      <figcaption>Frame 02</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/video-frames/frame-03.jpg" alt="Captured video frame three">
-      <figcaption>Frame 03</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/video-frames/frame-04.jpg" alt="Captured video frame four">
-      <figcaption>Frame 04</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/video-frames/frame-05.jpg" alt="Captured video frame five">
-      <figcaption>Frame 05</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/video-frames/frame-06.jpg" alt="Captured video frame six">
-      <figcaption>Frame 06</figcaption>
+      <img src="assets/winter-lantern.svg" alt="Tess's lantern illuminates the snow-covered village">
+      <figcaption>Chapter two · The lantern trail</figcaption>
     </figure>
   </section>
-  <a class="backLink" href="index.html">BACK TO THE MARKET</a>
-  <p class="disclaimer">Parody / simulation • No real-money wagering</p>
+  <p class="storyCopy">
+    Krampus set down his sack, shared the gingerbread he had brought
+    for the journey, and joined the village beneath the lights. By
+    dawn, his bells were keeping time with the carol. The old tale
+    says that even the grumpiest winter spirit can be welcomed in
+    from the cold.
+  </p>
+  <a class="backLink" href="index.html">RETURN TO THE WINTER TALE</a>
+  <p class="disclaimer">A playful holiday story • Pretend points only • No real-money wagering</p>
 </main>
 </body>
 </html>
