@@ -73,6 +73,38 @@ video {
   background: #000;
 }
 
+.frameGallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.frameGallery figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #081712;
+}
+
+.frameGallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.frameGallery figcaption {
+  padding: 9px 10px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
 .backLink {
   display: inline-flex;
   align-items: center;
@@ -119,6 +151,32 @@ video {
     <source src="assets/results.mp4" type="video/mp4">
     Your browser can't play this video.
   </video>
+  <section class="frameGallery" aria-label="Images captured from the results video">
+    <figure>
+      <img src="assets/video-frames/frame-01.jpg" alt="Captured video frame one">
+      <figcaption>Frame 01</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/video-frames/frame-02.jpg" alt="Captured video frame two">
+      <figcaption>Frame 02</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/video-frames/frame-03.jpg" alt="Captured video frame three">
+      <figcaption>Frame 03</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/video-frames/frame-04.jpg" alt="Captured video frame four">
+      <figcaption>Frame 04</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/video-frames/frame-05.jpg" alt="Captured video frame five">
+      <figcaption>Frame 05</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/video-frames/frame-06.jpg" alt="Captured video frame six">
+      <figcaption>Frame 06</figcaption>
+    </figure>
+  </section>
   <a class="backLink" href="index.html">BACK TO THE MARKET</a>
   <p class="disclaimer">Parody / simulation • No real-money wagering</p>
 </main>

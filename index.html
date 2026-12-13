@@ -113,6 +113,22 @@ body {
   line-height: 1.55;
 }
 
+.openingFrames {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: -18px 0 28px;
+}
+
+.openingFrames img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid #315243;
+  border-radius: 12px;
+  background: #06140f;
+}
+
 .enterMarket {
   width: 100%;
   min-height: 58px;
@@ -203,6 +219,22 @@ body {
   margin: 0;
   color: var(--muted);
   font-size: 14px;
+}
+
+.frameStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.frameStrip img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid #315243;
+  border-radius: 9px;
+  background: #06140f;
 }
 
 .resultsLink {
@@ -511,6 +543,11 @@ input {
       One big black cock or two? Step into the simulated market
       and place your play-money bet.
     </p>
+    <div class="openingFrames" aria-label="Frames captured from the rooster prop video">
+      <img src="assets/video-frames/frame-01.jpg" alt="Rooster prop video frame one">
+      <img src="assets/video-frames/frame-03.jpg" alt="Rooster prop video frame two">
+      <img src="assets/video-frames/frame-05.jpg" alt="Rooster prop video frame three">
+    </div>
     <button class="enterMarket" id="enterMarket" type="button">
       ENTER THE MARKET
     </button>
@@ -535,6 +572,12 @@ input {
   <section class="hero">
     <h1>Tess Cock Prop</h1>
     <p>Which outcome happens?</p>
+    <div class="frameStrip" aria-label="Video highlights">
+      <img src="assets/video-frames/frame-02.jpg" alt="Video highlight one">
+      <img src="assets/video-frames/frame-04.jpg" alt="Video highlight two">
+      <img src="assets/video-frames/frame-06.jpg" alt="Video highlight three">
+      <img src="assets/video-frames/frame-07.jpg" alt="Video highlight four">
+    </div>
     <a class="resultsLink" href="results.html">VIEW RESULTS</a>
   </section>
 
