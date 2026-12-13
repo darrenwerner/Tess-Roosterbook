@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
   <title id="title">The midnight chorus</title>
-  <desc id="desc">Two roosters sing under a strand of holiday lights while a friendly Krampus listens beside a snowy village hearth.</desc>
+  <desc id="desc">Two cocks sing under a strand of holiday lights while a friendly Krampus listens beside a snowy village hearth.</desc>
   <defs>
     <linearGradient id="night" x2="0" y2="1"><stop stop-color="#18263c"/><stop offset="1" stop-color="#66364a"/></linearGradient>
     <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#f8e8d2"/><stop offset="1" stop-color="#a7c7c1"/></linearGradient>
